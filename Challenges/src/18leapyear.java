@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge18 {
+class challenge18 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("cheaking leap year");

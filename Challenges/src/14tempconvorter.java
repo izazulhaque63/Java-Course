@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge14 {
+class challenge14 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("welcome to temprature converter");

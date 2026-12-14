@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge16 {
+class challenge16 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("number cheacking");

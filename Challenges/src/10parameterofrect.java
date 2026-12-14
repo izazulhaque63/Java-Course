@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge10 {
+class challenge10 {
     static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("calculating parameter of rectangle");

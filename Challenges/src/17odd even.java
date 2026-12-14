@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge17 {
+class challenge17 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("cheaking your number is odd or even");

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge9 {
+class challenge9 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("calculating sum of two floating numbers");

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge15 {
+class challenge15 {
     public static void main(String[] args) {
         System.out.println("welcome to finding gretest number");
         Scanner input = new Scanner(System.in);

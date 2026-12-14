@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge19 {
+class challenge19 {
     static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("claculating grade based on percentage");

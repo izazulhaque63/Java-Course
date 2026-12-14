@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge11 {
+class challenge11 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("calculating area of triangle");

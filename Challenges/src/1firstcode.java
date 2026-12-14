@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge1 {
+ class challenge1 {
     static void main(String[] args) {
 
         System.out.println("please enter your name");

@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class swaping {
+ class swaping {
     static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("welcome to swaping problem");

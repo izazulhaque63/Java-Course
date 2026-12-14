@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class challenge2 {
+class challenge2 {
 
     static void main(String[] args) {
         Scanner input = new Scanner(System.in);

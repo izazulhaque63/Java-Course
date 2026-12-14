@@ -1,6 +1,5 @@
 import java.util.Scanner;
-
-public class challenge12 {
+ class challenge12 {
     static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("simple intrest calculator");
