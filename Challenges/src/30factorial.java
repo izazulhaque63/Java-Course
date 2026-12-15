@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
-public class factorial30 {
-    public static void main(String[] args) {
+class factorial30 {
+    static void main(String[] args) {
         Scanner input = new Scanner(System.in);
 
         System.out.println("Welcome to factorial");
@@ -18,6 +18,7 @@ public class factorial30 {
         long fact = 1;
         int i = 2;
         while (i <= num) {
+            System.out.println(i);
             fact *= i;
             i++;
         }
