@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class sumofdigit31 {
+class sumofdigit31 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("welcome to sum of digit");
@@ -12,6 +12,7 @@ public class sumofdigit31 {
     public static int sumOfDigits(int num) {
     int sum = 0;
     while(num > 0){
+        System.out.println(sum);
         sum = (sum + num % 10);
         num = num / 10;
     }
