@@ -1,4 +1,4 @@
-public class course {
+class course {
     static String maxCapacity;
     String courseName;
     int enrolledStudent;
