@@ -1,4 +1,4 @@
-public class book {
+class book {
         static int TotalNumberOfbooks;
         String title;
         String author;

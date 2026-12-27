@@ -1,6 +1,5 @@
 import java.util.Scanner;
-
-public class reversenum35 {
+class reversenum35 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("welcome to sum of digit");
