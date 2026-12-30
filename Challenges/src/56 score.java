@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class score56 {
+class score56 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("giving score based on the student marks");
