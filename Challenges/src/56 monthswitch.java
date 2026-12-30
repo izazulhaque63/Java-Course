@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class monthswitch56 {
+class monthswitch56 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("welcome to month mapping");
