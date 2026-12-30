@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class mintwonum53 {
+class mintwonum53 {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         System.out.println("finding to the minimum two number");
