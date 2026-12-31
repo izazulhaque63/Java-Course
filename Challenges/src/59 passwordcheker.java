@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class passwordcheker59 {
+class passwordcheker59 {
     public static void main(String[] args) {
         Scanner inpput = new Scanner(System.in);
         System.out.println("welcome to set your password");

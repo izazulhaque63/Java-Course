@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class forprime62 {
+class forprime62 {
     public static void main(String[] args) {
         System.out.println("welcome to using for loop cheaking prime number");
         Scanner input = new Scanner(System.in);

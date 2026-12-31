@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class forloopmutitable61 {
+class forloopmutitable61 {
     public static void main(String[] args) {
         System.out.println("welcome to using for loop multiplication table");
         Scanner input = new Scanner(System.in);
